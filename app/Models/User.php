@@ -45,4 +45,12 @@ class User extends Authenticatable
     {
         return $this->heeftRol('admin', 'magazijnmedewerker');
     }
+
+    /**
+     * Mag deze gebruiker het Overzicht Allergenen bekijken? (userstory 01: manager)
+     */
+    public function magAllergenenZien(): bool
+    {
+        return $this->heeftRol('admin', 'manager');
+    }
 }

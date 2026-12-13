@@ -8,7 +8,7 @@ return new class extends Migration
 {
     /**
      * Voegt de kolom rol toe aan de users tabel.
-     * Mogelijke rollen: admin, magazijnmedewerker, gebruiker
+     * Mogelijke rollen: admin, manager, magazijnmedewerker, gebruiker
      */
     public function up(): void
     {
