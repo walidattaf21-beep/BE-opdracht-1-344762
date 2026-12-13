@@ -48,7 +48,7 @@ CREATE TABLE `allergeen` (
 
 LOCK TABLES `allergeen` WRITE;
 /*!40000 ALTER TABLE `allergeen` DISABLE KEYS */;
-INSERT INTO `allergeen` VALUES (1,'Gluten','Dit product bevat gluten',_binary '',NULL,'2026-12-13 15:55:13.176655','2026-12-13 15:55:13.176658'),(2,'Gelatine','Dit product bevat gelatine',_binary '',NULL,'2026-12-13 15:55:13.176708','2026-12-13 15:55:13.176708'),(3,'AZO-Kleurstof','Dit product bevat AZO-kleurstoffen',_binary '',NULL,'2026-12-13 15:55:13.176721','2026-12-13 15:55:13.176721'),(4,'Lactose','Dit product bevat lactose',_binary '',NULL,'2026-12-13 15:55:13.176725','2026-12-13 15:55:13.176725'),(5,'Soja','Dit product bevat soja',_binary '',NULL,'2026-12-13 15:55:13.176728','2026-12-13 15:55:13.176728');
+INSERT INTO `allergeen` VALUES (1,'Gluten','Dit product bevat gluten',_binary '',NULL,'2026-12-13 22:28:42.684560','2026-12-13 22:28:42.684564'),(2,'Gelatine','Dit product bevat gelatine',_binary '',NULL,'2026-12-13 22:28:42.684650','2026-12-13 22:28:42.684651'),(3,'AZO-Kleurstof','Dit product bevat AZO-kleurstoffen',_binary '',NULL,'2026-12-13 22:28:42.684675','2026-12-13 22:28:42.684676'),(4,'Lactose','Dit product bevat lactose',_binary '',NULL,'2026-12-13 22:28:42.684685','2026-12-13 22:28:42.684685'),(5,'Soja','Dit product bevat soja',_binary '',NULL,'2026-12-13 22:28:42.684692','2026-12-13 22:28:42.684693');
 /*!40000 ALTER TABLE `allergeen` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -129,7 +129,7 @@ CREATE TABLE `contact` (
 
 LOCK TABLES `contact` WRITE;
 /*!40000 ALTER TABLE `contact` DISABLE KEYS */;
-INSERT INTO `contact` VALUES (1,'Van Gilslaan','34','1045CB','Hilvarenbeek',_binary '',NULL,'2026-12-13 15:55:13.198600','2026-12-13 15:55:13.198605'),(2,'Den Dolderpad','2','1067RC','Utrecht',_binary '',NULL,'2026-12-13 15:55:13.198665','2026-12-13 15:55:13.198665'),(3,'Fredo Raalteweg','257','1236OP','Nijmegen',_binary '',NULL,'2026-12-13 15:55:13.198684','2026-12-13 15:55:13.198684'),(4,'Bertrand Russellhof','21','2034AP','Den Haag',_binary '',NULL,'2026-12-13 15:55:13.198690','2026-12-13 15:55:13.198690'),(5,'Leon van Bonstraat','213','145XC','Lunteren',_binary '',NULL,'2026-12-13 15:55:13.198694','2026-12-13 15:55:13.198694'),(6,'Bea van Lingenlaan','234','2197FG','Sint Pancras',_binary '',NULL,'2026-12-13 15:55:13.198699','2026-12-13 15:55:13.198699');
+INSERT INTO `contact` VALUES (1,'Van Gilslaan','34','1045CB','Hilvarenbeek',_binary '',NULL,'2026-12-13 22:28:42.706446','2026-12-13 22:28:42.706449'),(2,'Den Dolderpad','2','1067RC','Utrecht',_binary '',NULL,'2026-12-13 22:28:42.706516','2026-12-13 22:28:42.706518'),(3,'Fredo Raalteweg','257','1236OP','Nijmegen',_binary '',NULL,'2026-12-13 22:28:42.706539','2026-12-13 22:28:42.706540'),(4,'Bertrand Russellhof','21','2034AP','Den Haag',_binary '',NULL,'2026-12-13 22:28:42.706548','2026-12-13 22:28:42.706549'),(5,'Leon van Bonstraat','213','145XC','Lunteren',_binary '',NULL,'2026-12-13 22:28:42.706556','2026-12-13 22:28:42.706556'),(6,'Bea van Lingenlaan','234','2197FG','Sint Pancras',_binary '',NULL,'2026-12-13 22:28:42.706563','2026-12-13 22:28:42.706564');
 /*!40000 ALTER TABLE `contact` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -253,7 +253,7 @@ CREATE TABLE `leverancier` (
 
 LOCK TABLES `leverancier` WRITE;
 /*!40000 ALTER TABLE `leverancier` DISABLE KEYS */;
-INSERT INTO `leverancier` VALUES (1,'Venco','Bert van Linge','L1029384719','06-28493827',1,_binary '',NULL,'2026-12-13 15:55:13.235779','2026-12-13 15:55:13.235784'),(2,'Astra Sweets','Jasper del Monte','L1029284315','06-39398734',2,_binary '',NULL,'2026-12-13 15:55:13.235920','2026-12-13 15:55:13.235921'),(3,'Haribo','Sven Stalman','L1029324748','06-24383291',3,_binary '',NULL,'2026-12-13 15:55:13.235938','2026-12-13 15:55:13.235938'),(4,'Basset','Joyce Stelterberg','L1023845773','06-48293823',4,_binary '',NULL,'2026-12-13 15:55:13.235946','2026-12-13 15:55:13.235946'),(5,'De Bron','Remco Veenstra','L1023857736','06-34291234',5,_binary '',NULL,'2026-12-13 15:55:13.235953','2026-12-13 15:55:13.235954'),(6,'Quality Street','Johan Nooij','L1029234586','06-23458456',6,_binary '',NULL,'2026-12-13 15:55:13.235961','2026-12-13 15:55:13.235961'),(7,'Hom Ken Food','Hom Ken','L1029234599','06-23458477',NULL,_binary '',NULL,'2026-12-13 15:55:13.235972','2026-12-13 15:55:13.235972');
+INSERT INTO `leverancier` VALUES (1,'Venco','Bert van Linge','L1029384719','06-28493827',1,_binary '',NULL,'2026-12-13 22:28:42.742769','2026-12-13 22:28:42.742772'),(2,'Astra Sweets','Jasper del Monte','L1029284315','06-39398734',2,_binary '',NULL,'2026-12-13 22:28:42.742879','2026-12-13 22:28:42.742881'),(3,'Haribo','Sven Stalman','L1029324748','06-24383291',3,_binary '',NULL,'2026-12-13 22:28:42.742907','2026-12-13 22:28:42.742908'),(4,'Basset','Joyce Stelterberg','L1023845773','06-48293823',4,_binary '',NULL,'2026-12-13 22:28:42.742921','2026-12-13 22:28:42.742922'),(5,'De Bron','Remco Veenstra','L1023857736','06-34291234',5,_binary '',NULL,'2026-12-13 22:28:42.742933','2026-12-13 22:28:42.742934'),(6,'Quality Street','Johan Nooij','L1029234586','06-23458456',6,_binary '',NULL,'2026-12-13 22:28:42.742945','2026-12-13 22:28:42.742946'),(7,'Hom Ken Food','Hom Ken','L1029234599','06-23458477',NULL,_binary '',NULL,'2026-12-13 22:28:42.742957','2026-12-13 22:28:42.742958');
 /*!40000 ALTER TABLE `leverancier` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -285,7 +285,7 @@ CREATE TABLE `magazijn` (
 
 LOCK TABLES `magazijn` WRITE;
 /*!40000 ALTER TABLE `magazijn` DISABLE KEYS */;
-INSERT INTO `magazijn` VALUES (1,1,5.0,453,_binary '',NULL,'2026-12-13 15:55:13.280047','2026-12-13 15:55:13.280051'),(2,2,2.5,400,_binary '',NULL,'2026-12-13 15:55:13.280197','2026-12-13 15:55:13.280198'),(3,3,5.0,1,_binary '',NULL,'2026-12-13 15:55:13.280218','2026-12-13 15:55:13.280218'),(4,4,1.0,800,_binary '',NULL,'2026-12-13 15:55:13.280225','2026-12-13 15:55:13.280225'),(5,5,3.0,234,_binary '',NULL,'2026-12-13 15:55:13.280231','2026-12-13 15:55:13.280231'),(6,6,2.0,345,_binary '',NULL,'2026-12-13 15:55:13.280237','2026-12-13 15:55:13.280238'),(7,7,1.0,795,_binary '',NULL,'2026-12-13 15:55:13.280243','2026-12-13 15:55:13.280243'),(8,8,10.0,233,_binary '',NULL,'2026-12-13 15:55:13.280254','2026-12-13 15:55:13.280254'),(9,9,2.5,123,_binary '',NULL,'2026-12-13 15:55:13.280261','2026-12-13 15:55:13.280261'),(10,10,3.0,NULL,_binary '',NULL,'2026-12-13 15:55:13.280267','2026-12-13 15:55:13.280267'),(11,11,2.0,367,_binary '',NULL,'2026-12-13 15:55:13.280273','2026-12-13 15:55:13.280273'),(12,12,1.0,467,_binary '',NULL,'2026-12-13 15:55:13.280278','2026-12-13 15:55:13.280279'),(13,13,5.0,20,_binary '',NULL,'2026-12-13 15:55:13.280284','2026-12-13 15:55:13.280285');
+INSERT INTO `magazijn` VALUES (1,1,5.0,453,_binary '',NULL,'2026-12-13 22:28:42.777802','2026-12-13 22:28:42.777805'),(2,2,2.5,400,_binary '',NULL,'2026-12-13 22:28:42.777882','2026-12-13 22:28:42.777883'),(3,3,5.0,1,_binary '',NULL,'2026-12-13 22:28:42.777910','2026-12-13 22:28:42.777911'),(4,4,1.0,800,_binary '',NULL,'2026-12-13 22:28:42.777925','2026-12-13 22:28:42.777925'),(5,5,3.0,234,_binary '',NULL,'2026-12-13 22:28:42.777936','2026-12-13 22:28:42.777936'),(6,6,2.0,345,_binary '',NULL,'2026-12-13 22:28:42.777947','2026-12-13 22:28:42.777947'),(7,7,1.0,795,_binary '',NULL,'2026-12-13 22:28:42.777958','2026-12-13 22:28:42.777958'),(8,8,10.0,233,_binary '',NULL,'2026-12-13 22:28:42.777968','2026-12-13 22:28:42.777969'),(9,9,2.5,123,_binary '',NULL,'2026-12-13 22:28:42.777980','2026-12-13 22:28:42.777981'),(10,10,3.0,NULL,_binary '',NULL,'2026-12-13 22:28:42.777992','2026-12-13 22:28:42.777992'),(11,11,2.0,367,_binary '',NULL,'2026-12-13 22:28:42.778003','2026-12-13 22:28:42.778003'),(12,12,1.0,467,_binary '',NULL,'2026-12-13 22:28:42.778014','2026-12-13 22:28:42.778014'),(13,13,5.0,20,_binary '',NULL,'2026-12-13 22:28:42.778028','2026-12-13 22:28:42.778029');
 /*!40000 ALTER TABLE `magazijn` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -301,7 +301,7 @@ CREATE TABLE `migrations` (
   `migration` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
   `batch` int NOT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -310,7 +310,7 @@ CREATE TABLE `migrations` (
 
 LOCK TABLES `migrations` WRITE;
 /*!40000 ALTER TABLE `migrations` DISABLE KEYS */;
-INSERT INTO `migrations` VALUES (1,'0001_01_01_000000_create_users_table',1),(2,'0001_01_01_000001_create_cache_table',1),(3,'0001_01_01_000002_create_jobs_table',1),(4,'2026_09_23_000001_add_rol_to_users_table',1);
+INSERT INTO `migrations` VALUES (1,'0001_01_01_000000_create_users_table',1),(2,'0001_01_01_000001_create_cache_table',1),(3,'0001_01_01_000002_create_jobs_table',1),(4,'2026_09_23_000001_add_rol_to_users_table',1),(5,'2026_10_01_090019_import_database_jamin',2),(6,'2026_10_31_000001_update_opdracht2_data',2),(7,'2026_12_13_000001_database_jamin_opdracht4',2);
 /*!40000 ALTER TABLE `migrations` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -363,7 +363,7 @@ CREATE TABLE `product` (
 
 LOCK TABLES `product` WRITE;
 /*!40000 ALTER TABLE `product` DISABLE KEYS */;
-INSERT INTO `product` VALUES (1,'Mintnopjes','8719587231278',_binary '',NULL,'2026-12-13 15:55:13.151381','2026-12-13 15:55:13.151386'),(2,'Schoolkrijt','8719587326713',_binary '',NULL,'2026-12-13 15:55:13.151486','2026-12-13 15:55:13.151487'),(3,'Honingdrop','8719587327836',_binary '',NULL,'2026-12-13 15:55:13.151502','2026-12-13 15:55:13.151503'),(4,'Zure Beren','8719587321441',_binary '',NULL,'2026-12-13 15:55:13.151506','2026-12-13 15:55:13.151506'),(5,'Cola Flesjes','8719587321237',_binary '',NULL,'2026-12-13 15:55:13.151509','2026-12-13 15:55:13.151509'),(6,'Turtles','8719587322245',_binary '',NULL,'2026-12-13 15:55:13.151511','2026-12-13 15:55:13.151511'),(7,'Witte Muizen','8719587328256',_binary '',NULL,'2026-12-13 15:55:13.151514','2026-12-13 15:55:13.151514'),(8,'Reuzen Slangen','8719587325641',_binary '',NULL,'2026-12-13 15:55:13.151516','2026-12-13 15:55:13.151516'),(9,'Zoute Rijen','8719587322739',_binary '',NULL,'2026-12-13 15:55:13.151520','2026-12-13 15:55:13.151520'),(10,'Winegums','8719587327527',_binary '',NULL,'2026-12-13 15:55:13.151547','2026-12-13 15:55:13.151547'),(11,'Drop Munten','8719587322345',_binary '',NULL,'2026-12-13 15:55:13.151549','2026-12-13 15:55:13.151549'),(12,'Kruis Drop','8719587322265',_binary '',NULL,'2026-12-13 15:55:13.151552','2026-12-13 15:55:13.151552'),(13,'Zoute Ruitjes','8719587323256',_binary '',NULL,'2026-12-13 15:55:13.151631','2026-12-13 15:55:13.151632'),(14,'Drop ninja\'s','8719587323277',_binary '',NULL,'2026-12-13 15:55:13.151648','2026-12-13 15:55:13.151648');
+INSERT INTO `product` VALUES (1,'Mintnopjes','8719587231278',_binary '',NULL,'2026-12-13 22:28:42.663430','2026-12-13 22:28:42.663433'),(2,'Schoolkrijt','8719587326713',_binary '',NULL,'2026-12-13 22:28:42.663504','2026-12-13 22:28:42.663506'),(3,'Honingdrop','8719587327836',_binary '',NULL,'2026-12-13 22:28:42.663532','2026-12-13 22:28:42.663532'),(4,'Zure Beren','8719587321441',_binary '',NULL,'2026-12-13 22:28:42.663541','2026-12-13 22:28:42.663541'),(5,'Cola Flesjes','8719587321237',_binary '',NULL,'2026-12-13 22:28:42.663548','2026-12-13 22:28:42.663549'),(6,'Turtles','8719587322245',_binary '',NULL,'2026-12-13 22:28:42.663555','2026-12-13 22:28:42.663556'),(7,'Witte Muizen','8719587328256',_binary '',NULL,'2026-12-13 22:28:42.663562','2026-12-13 22:28:42.663563'),(8,'Reuzen Slangen','8719587325641',_binary '',NULL,'2026-12-13 22:28:42.663569','2026-12-13 22:28:42.663569'),(9,'Zoute Rijen','8719587322739',_binary '',NULL,'2026-12-13 22:28:42.663576','2026-12-13 22:28:42.663577'),(10,'Winegums','8719587327527',_binary '\0',NULL,'2026-12-13 22:28:42.663583','2026-12-13 22:28:42.896088'),(11,'Drop Munten','8719587322345',_binary '',NULL,'2026-12-13 22:28:42.663589','2026-12-13 22:28:42.663590'),(12,'Kruis Drop','8719587322265',_binary '',NULL,'2026-12-13 22:28:42.663596','2026-12-13 22:28:42.663596'),(13,'Zoute Ruitjes','8719587323256',_binary '',NULL,'2026-12-13 22:28:42.663602','2026-12-13 22:28:42.663603'),(14,'Drop ninja\'s','8719587323277',_binary '',NULL,'2026-12-13 22:28:42.663609','2026-12-13 22:28:42.663610');
 /*!40000 ALTER TABLE `product` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -396,7 +396,7 @@ CREATE TABLE `productperallergeen` (
 
 LOCK TABLES `productperallergeen` WRITE;
 /*!40000 ALTER TABLE `productperallergeen` DISABLE KEYS */;
-INSERT INTO `productperallergeen` VALUES (1,1,2,_binary '',NULL,'2026-12-13 15:55:13.327377','2026-12-13 15:55:13.327395'),(2,1,1,_binary '',NULL,'2026-12-13 15:55:13.327513','2026-12-13 15:55:13.327514'),(3,1,3,_binary '',NULL,'2026-12-13 15:55:13.327541','2026-12-13 15:55:13.327542'),(4,3,4,_binary '',NULL,'2026-12-13 15:55:13.327553','2026-12-13 15:55:13.327553'),(5,6,5,_binary '',NULL,'2026-12-13 15:55:13.327562','2026-12-13 15:55:13.327562'),(6,9,2,_binary '',NULL,'2026-12-13 15:55:13.327572','2026-12-13 15:55:13.327573'),(7,9,5,_binary '',NULL,'2026-12-13 15:55:13.327589','2026-12-13 15:55:13.327589'),(8,10,2,_binary '',NULL,'2026-12-13 15:55:13.327598','2026-12-13 15:55:13.327598'),(9,12,4,_binary '',NULL,'2026-12-13 15:55:13.327608','2026-12-13 15:55:13.327609'),(10,13,1,_binary '',NULL,'2026-12-13 15:55:13.327622','2026-12-13 15:55:13.327622'),(11,13,4,_binary '',NULL,'2026-12-13 15:55:13.327630','2026-12-13 15:55:13.327630'),(12,13,5,_binary '',NULL,'2026-12-13 15:55:13.327638','2026-12-13 15:55:13.327638'),(13,14,5,_binary '',NULL,'2026-12-13 15:55:13.327653','2026-12-13 15:55:13.327653');
+INSERT INTO `productperallergeen` VALUES (1,1,2,_binary '',NULL,'2026-12-13 22:28:42.821023','2026-12-13 22:28:42.821026'),(2,1,1,_binary '',NULL,'2026-12-13 22:28:42.821110','2026-12-13 22:28:42.821112'),(3,1,3,_binary '',NULL,'2026-12-13 22:28:42.821140','2026-12-13 22:28:42.821141'),(4,3,4,_binary '',NULL,'2026-12-13 22:28:42.821157','2026-12-13 22:28:42.821157'),(5,6,5,_binary '',NULL,'2026-12-13 22:28:42.821171','2026-12-13 22:28:42.821172'),(6,9,2,_binary '',NULL,'2026-12-13 22:28:42.821186','2026-12-13 22:28:42.821187'),(7,9,5,_binary '',NULL,'2026-12-13 22:28:42.821202','2026-12-13 22:28:42.821202'),(8,10,2,_binary '',NULL,'2026-12-13 22:28:42.821219','2026-12-13 22:28:42.821219'),(9,12,4,_binary '',NULL,'2026-12-13 22:28:42.821234','2026-12-13 22:28:42.821235'),(10,13,1,_binary '',NULL,'2026-12-13 22:28:42.821249','2026-12-13 22:28:42.821250'),(11,13,4,_binary '',NULL,'2026-12-13 22:28:42.821267','2026-12-13 22:28:42.821268'),(12,13,5,_binary '',NULL,'2026-12-13 22:28:42.821289','2026-12-13 22:28:42.821290'),(13,14,5,_binary '',NULL,'2026-12-13 22:28:42.821306','2026-12-13 22:28:42.821307');
 /*!40000 ALTER TABLE `productperallergeen` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -432,7 +432,7 @@ CREATE TABLE `productperleverancier` (
 
 LOCK TABLES `productperleverancier` WRITE;
 /*!40000 ALTER TABLE `productperleverancier` DISABLE KEYS */;
-INSERT INTO `productperleverancier` VALUES (1,1,1,'2023-04-09',23,'2023-04-16',_binary '',NULL,'2026-12-13 15:55:13.379418','2026-12-13 15:55:13.379425'),(2,1,1,'2023-04-18',21,'2023-04-25',_binary '',NULL,'2026-12-13 15:55:13.379504','2026-12-13 15:55:13.379505'),(3,1,2,'2023-04-09',12,'2023-04-16',_binary '',NULL,'2026-12-13 15:55:13.379522','2026-12-13 15:55:13.379522'),(4,1,3,'2023-04-10',11,'2023-04-17',_binary '',NULL,'2026-12-13 15:55:13.379530','2026-12-13 15:55:13.379531'),(5,2,4,'2023-04-14',16,'2023-04-21',_binary '',NULL,'2026-12-13 15:55:13.379538','2026-12-13 15:55:13.379538'),(6,2,4,'2023-04-21',23,'2023-04-28',_binary '',NULL,'2026-12-13 15:55:13.379546','2026-12-13 15:55:13.379546'),(7,2,5,'2023-04-14',45,'2023-04-21',_binary '',NULL,'2026-12-13 15:55:13.379554','2026-12-13 15:55:13.379554'),(8,2,6,'2023-04-14',30,'2023-04-21',_binary '',NULL,'2026-12-13 15:55:13.379565','2026-12-13 15:55:13.379565'),(9,3,7,'2023-04-12',12,'2023-04-19',_binary '',NULL,'2026-12-13 15:55:13.379572','2026-12-13 15:55:13.379572'),(10,3,7,'2023-04-19',23,'2023-04-26',_binary '',NULL,'2026-12-13 15:55:13.379580','2026-12-13 15:55:13.379581'),(11,3,8,'2023-04-10',12,'2023-04-17',_binary '',NULL,'2026-12-13 15:55:13.379588','2026-12-13 15:55:13.379588'),(12,3,9,'2023-04-11',1,'2023-04-18',_binary '',NULL,'2026-12-13 15:55:13.379602','2026-12-13 15:55:13.379602'),(13,4,10,'2023-04-16',24,'2023-04-30',_binary '',NULL,'2026-12-13 15:55:13.379610','2026-12-13 15:55:13.379610'),(14,5,11,'2023-04-10',47,'2023-04-17',_binary '',NULL,'2026-12-13 15:55:13.379618','2026-12-13 15:55:13.379618'),(15,5,11,'2023-04-19',60,'2023-04-26',_binary '',NULL,'2026-12-13 15:55:13.379626','2026-12-13 15:55:13.379626'),(16,5,12,'2023-04-11',45,NULL,_binary '',NULL,'2026-12-13 15:55:13.379633','2026-12-13 15:55:13.379633'),(17,5,13,'2023-04-12',23,NULL,_binary '',NULL,'2026-12-13 15:55:13.379641','2026-12-13 15:55:13.379641'),(18,7,14,'2023-04-14',20,NULL,_binary '',NULL,'2026-12-13 15:55:13.379649','2026-12-13 15:55:13.379649');
+INSERT INTO `productperleverancier` VALUES (1,1,1,'2023-04-09',23,'2023-04-16',_binary '',NULL,'2026-12-13 22:28:42.875618','2026-12-13 22:28:42.875621'),(2,1,1,'2023-04-18',21,'2023-04-25',_binary '',NULL,'2026-12-13 22:28:42.875730','2026-12-13 22:28:42.875732'),(3,1,2,'2023-04-09',12,'2023-04-16',_binary '',NULL,'2026-12-13 22:28:42.875761','2026-12-13 22:28:42.875761'),(4,1,3,'2023-04-10',11,'2023-04-17',_binary '',NULL,'2026-12-13 22:28:42.875779','2026-12-13 22:28:42.875779'),(5,2,4,'2023-04-14',16,'2023-04-21',_binary '',NULL,'2026-12-13 22:28:42.875794','2026-12-13 22:28:42.875795'),(6,2,4,'2023-04-21',23,'2023-04-28',_binary '',NULL,'2026-12-13 22:28:42.875810','2026-12-13 22:28:42.875811'),(7,2,5,'2023-04-14',45,'2023-04-21',_binary '',NULL,'2026-12-13 22:28:42.875826','2026-12-13 22:28:42.875827'),(8,2,6,'2023-04-14',30,'2023-04-21',_binary '',NULL,'2026-12-13 22:28:42.875843','2026-12-13 22:28:42.875843'),(9,3,7,'2023-04-12',12,'2023-04-19',_binary '',NULL,'2026-12-13 22:28:42.875859','2026-12-13 22:28:42.875859'),(10,3,7,'2023-04-19',23,'2023-04-26',_binary '',NULL,'2026-12-13 22:28:42.875874','2026-12-13 22:28:42.875875'),(11,3,8,'2023-04-10',12,'2023-04-17',_binary '',NULL,'2026-12-13 22:28:42.875891','2026-12-13 22:28:42.875892'),(12,3,9,'2023-04-11',1,'2023-04-18',_binary '',NULL,'2026-12-13 22:28:42.875907','2026-12-13 22:28:42.875908'),(13,4,10,'2023-04-16',24,'2023-04-30',_binary '',NULL,'2026-12-13 22:28:42.875934','2026-12-13 22:28:42.875934'),(14,5,11,'2023-04-10',47,'2023-04-17',_binary '',NULL,'2026-12-13 22:28:42.875949','2026-12-13 22:28:42.875950'),(15,5,11,'2023-04-19',60,'2023-04-26',_binary '',NULL,'2026-12-13 22:28:42.875965','2026-12-13 22:28:42.875965'),(16,5,12,'2023-04-11',45,NULL,_binary '',NULL,'2026-12-13 22:28:42.875980','2026-12-13 22:28:42.875981'),(17,5,13,'2023-04-12',23,NULL,_binary '',NULL,'2026-12-13 22:28:42.875996','2026-12-13 22:28:42.875997'),(18,7,14,'2023-04-14',20,NULL,_binary '',NULL,'2026-12-13 22:28:42.876012','2026-12-13 22:28:42.876013');
 /*!40000 ALTER TABLE `productperleverancier` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -650,11 +650,11 @@ DELIMITER ;
 /*!50003 SET @saved_cs_client      = @@character_set_client */ ;
 /*!50003 SET @saved_cs_results     = @@character_set_results */ ;
 /*!50003 SET @saved_col_connection = @@collation_connection */ ;
-/*!50003 SET character_set_client  = cp850 */ ;
-/*!50003 SET character_set_results = cp850 */ ;
-/*!50003 SET collation_connection  = cp850_general_ci */ ;
+/*!50003 SET character_set_client  = utf8mb4 */ ;
+/*!50003 SET character_set_results = utf8mb4 */ ;
+/*!50003 SET collation_connection  = utf8mb4_unicode_ci */ ;
 /*!50003 SET @saved_sql_mode       = @@sql_mode */ ;
-/*!50003 SET sql_mode              = '' */ ;
+/*!50003 SET sql_mode              = 'ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION' */ ;
 DELIMITER ;;
 CREATE DEFINER=`root`@`localhost` PROCEDURE `sp_CountProductenMetAllergenen`(
      IN p_AllergeenId   TINYINT UNSIGNED
@@ -665,7 +665,6 @@ BEGIN
     INNER JOIN Product AS PROD
             ON PROD.Id = PPAL.ProductId
     WHERE   PPAL.IsActief = 1
-      AND   PROD.IsActief = 1
       AND   (p_AllergeenId IS NULL OR p_AllergeenId = 0 OR PPAL.AllergeenId = p_AllergeenId);
 END ;;
 DELIMITER ;
@@ -677,11 +676,11 @@ DELIMITER ;
 /*!50003 SET @saved_cs_client      = @@character_set_client */ ;
 /*!50003 SET @saved_cs_results     = @@character_set_results */ ;
 /*!50003 SET @saved_col_connection = @@collation_connection */ ;
-/*!50003 SET character_set_client  = cp850 */ ;
-/*!50003 SET character_set_results = cp850 */ ;
-/*!50003 SET collation_connection  = cp850_general_ci */ ;
+/*!50003 SET character_set_client  = utf8mb4 */ ;
+/*!50003 SET character_set_results = utf8mb4 */ ;
+/*!50003 SET collation_connection  = utf8mb4_unicode_ci */ ;
 /*!50003 SET @saved_sql_mode       = @@sql_mode */ ;
-/*!50003 SET sql_mode              = '' */ ;
+/*!50003 SET sql_mode              = 'ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION' */ ;
 DELIMITER ;;
 CREATE DEFINER=`root`@`localhost` PROCEDURE `sp_GetAllAllergenen`()
 BEGIN
@@ -697,15 +696,51 @@ DELIMITER ;
 /*!50003 SET character_set_client  = @saved_cs_client */ ;
 /*!50003 SET character_set_results = @saved_cs_results */ ;
 /*!50003 SET collation_connection  = @saved_col_connection */ ;
+/*!50003 DROP PROCEDURE IF EXISTS `sp_GetGeleverdeProducten` */;
+/*!50003 SET @saved_cs_client      = @@character_set_client */ ;
+/*!50003 SET @saved_cs_results     = @@character_set_results */ ;
+/*!50003 SET @saved_col_connection = @@collation_connection */ ;
+/*!50003 SET character_set_client  = utf8mb4 */ ;
+/*!50003 SET character_set_results = utf8mb4 */ ;
+/*!50003 SET collation_connection  = utf8mb4_unicode_ci */ ;
+/*!50003 SET @saved_sql_mode       = @@sql_mode */ ;
+/*!50003 SET sql_mode              = 'ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION' */ ;
+DELIMITER ;;
+CREATE DEFINER=`root`@`localhost` PROCEDURE `sp_GetGeleverdeProducten`(IN p_LeverancierId TINYINT UNSIGNED)
+BEGIN
+                -- Haal de producten op van Ã©Ã©n leverancier
+                -- Gebruik MAX(DatumLevering) zodat elk product maar Ã©Ã©n keer verschijnt
+                -- Sorteer op AantalAanwezig aflopend
+                SELECT
+                    p.Id AS ProductId,
+                    p.Naam AS ProductNaam,
+                    p.Barcode,
+                    p.IsActief,
+                    m.VerpakkingsEenheidInKilogram,
+                    m.AantalAanwezig,
+                    MAX(ppl.DatumLevering) AS LaatsteLeverdatum,
+                    MAX(ppl.DatumLevering) AS LaatsteLeverbatum
+                FROM ProductPerLeverancier ppl
+                INNER JOIN Product p ON p.Id = ppl.ProductId
+                INNER JOIN Magazijn m ON m.ProductId = p.Id
+                WHERE ppl.LeverancierId = p_LeverancierId
+                GROUP BY p.Id, p.Naam, p.Barcode, p.IsActief, m.VerpakkingsEenheidInKilogram, m.AantalAanwezig
+                ORDER BY m.AantalAanwezig DESC;
+            END ;;
+DELIMITER ;
+/*!50003 SET sql_mode              = @saved_sql_mode */ ;
+/*!50003 SET character_set_client  = @saved_cs_client */ ;
+/*!50003 SET character_set_results = @saved_cs_results */ ;
+/*!50003 SET collation_connection  = @saved_col_connection */ ;
 /*!50003 DROP PROCEDURE IF EXISTS `sp_GetLeverancierByProductId` */;
 /*!50003 SET @saved_cs_client      = @@character_set_client */ ;
 /*!50003 SET @saved_cs_results     = @@character_set_results */ ;
 /*!50003 SET @saved_col_connection = @@collation_connection */ ;
-/*!50003 SET character_set_client  = cp850 */ ;
-/*!50003 SET character_set_results = cp850 */ ;
-/*!50003 SET collation_connection  = cp850_general_ci */ ;
+/*!50003 SET character_set_client  = utf8mb4 */ ;
+/*!50003 SET character_set_results = utf8mb4 */ ;
+/*!50003 SET collation_connection  = utf8mb4_unicode_ci */ ;
 /*!50003 SET @saved_sql_mode       = @@sql_mode */ ;
-/*!50003 SET sql_mode              = '' */ ;
+/*!50003 SET sql_mode              = 'ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION' */ ;
 DELIMITER ;;
 CREATE DEFINER=`root`@`localhost` PROCEDURE `sp_GetLeverancierByProductId`(
      IN p_ProductId     TINYINT UNSIGNED
@@ -735,15 +770,87 @@ DELIMITER ;
 /*!50003 SET character_set_client  = @saved_cs_client */ ;
 /*!50003 SET character_set_results = @saved_cs_results */ ;
 /*!50003 SET collation_connection  = @saved_col_connection */ ;
+/*!50003 DROP PROCEDURE IF EXISTS `sp_GetLeveranciersOverzicht` */;
+/*!50003 SET @saved_cs_client      = @@character_set_client */ ;
+/*!50003 SET @saved_cs_results     = @@character_set_results */ ;
+/*!50003 SET @saved_col_connection = @@collation_connection */ ;
+/*!50003 SET character_set_client  = utf8mb4 */ ;
+/*!50003 SET character_set_results = utf8mb4 */ ;
+/*!50003 SET collation_connection  = utf8mb4_unicode_ci */ ;
+/*!50003 SET @saved_sql_mode       = @@sql_mode */ ;
+/*!50003 SET sql_mode              = 'ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION' */ ;
+DELIMITER ;;
+CREATE DEFINER=`root`@`localhost` PROCEDURE `sp_GetLeveranciersOverzicht`()
+BEGIN
+                -- Haal alle leveranciers op met het aantal VERSCHILLENDE producten
+                -- Leveranciers worden gesorteerd op aantal producten (aflopend), daarna alfabetisch
+                SELECT
+                    l.Id,
+                    l.Naam,
+                    l.ContactPersoon,
+                    l.LeverancierNummer,
+                    l.Mobiel,
+                    COUNT(DISTINCT ppl.ProductId) AS AantalProducten
+                FROM Leverancier l
+                LEFT JOIN ProductPerLeverancier ppl ON ppl.LeverancierId = l.Id
+                GROUP BY l.Id, l.Naam, l.ContactPersoon, l.LeverancierNummer, l.Mobiel
+                ORDER BY AantalProducten DESC, l.Naam ASC;
+            END ;;
+DELIMITER ;
+/*!50003 SET sql_mode              = @saved_sql_mode */ ;
+/*!50003 SET character_set_client  = @saved_cs_client */ ;
+/*!50003 SET character_set_results = @saved_cs_results */ ;
+/*!50003 SET collation_connection  = @saved_col_connection */ ;
+/*!50003 DROP PROCEDURE IF EXISTS `sp_GetLeveringProduct` */;
+/*!50003 SET @saved_cs_client      = @@character_set_client */ ;
+/*!50003 SET @saved_cs_results     = @@character_set_results */ ;
+/*!50003 SET @saved_col_connection = @@collation_connection */ ;
+/*!50003 SET character_set_client  = utf8mb4 */ ;
+/*!50003 SET character_set_results = utf8mb4 */ ;
+/*!50003 SET collation_connection  = utf8mb4_unicode_ci */ ;
+/*!50003 SET @saved_sql_mode       = @@sql_mode */ ;
+/*!50003 SET sql_mode              = 'ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION' */ ;
+DELIMITER ;;
+CREATE DEFINER=`root`@`localhost` PROCEDURE `sp_GetLeveringProduct`(
+                IN p_ProductId TINYINT UNSIGNED,
+                IN p_LeverancierId TINYINT UNSIGNED
+            )
+BEGIN
+                -- Haal productgegevens op voor het leveringsformulier
+                -- Controleer expliciet via ProductPerLeverancier of de leverancier dit product levert
+                SELECT
+                    p.Id AS ProductId,
+                    p.Naam AS ProductNaam,
+                    p.Barcode,
+                    p.IsActief,
+                    l.Id AS LeverancierId,
+                    l.Naam AS LeverancierNaam,
+                    l.ContactPersoon,
+                    l.LeverancierNummer,
+                    l.Mobiel,
+                    m.VerpakkingsEenheidInKilogram,
+                    m.AantalAanwezig
+                FROM Product p
+                INNER JOIN ProductPerLeverancier ppl ON ppl.ProductId = p.Id AND ppl.LeverancierId = p_LeverancierId
+                INNER JOIN Leverancier l ON l.Id = ppl.LeverancierId
+                INNER JOIN Magazijn m ON m.ProductId = p.Id
+                WHERE p.Id = p_ProductId
+                LIMIT 1;
+            END ;;
+DELIMITER ;
+/*!50003 SET sql_mode              = @saved_sql_mode */ ;
+/*!50003 SET character_set_client  = @saved_cs_client */ ;
+/*!50003 SET character_set_results = @saved_cs_results */ ;
+/*!50003 SET collation_connection  = @saved_col_connection */ ;
 /*!50003 DROP PROCEDURE IF EXISTS `sp_GetProductenMetAllergenen` */;
 /*!50003 SET @saved_cs_client      = @@character_set_client */ ;
 /*!50003 SET @saved_cs_results     = @@character_set_results */ ;
 /*!50003 SET @saved_col_connection = @@collation_connection */ ;
-/*!50003 SET character_set_client  = cp850 */ ;
-/*!50003 SET character_set_results = cp850 */ ;
-/*!50003 SET collation_connection  = cp850_general_ci */ ;
+/*!50003 SET character_set_client  = utf8mb4 */ ;
+/*!50003 SET character_set_results = utf8mb4 */ ;
+/*!50003 SET collation_connection  = utf8mb4_unicode_ci */ ;
 /*!50003 SET @saved_sql_mode       = @@sql_mode */ ;
-/*!50003 SET sql_mode              = '' */ ;
+/*!50003 SET sql_mode              = 'ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION' */ ;
 DELIMITER ;;
 CREATE DEFINER=`root`@`localhost` PROCEDURE `sp_GetProductenMetAllergenen`(
      IN p_AllergeenId   TINYINT UNSIGNED
@@ -765,11 +872,96 @@ BEGIN
     LEFT JOIN Magazijn AS MAGA
             ON MAGA.ProductId = PROD.Id
     WHERE   PPAL.IsActief = 1
-      AND   PROD.IsActief = 1
       AND   (p_AllergeenId IS NULL OR p_AllergeenId = 0 OR PPAL.AllergeenId = p_AllergeenId)
     ORDER BY PROD.Naam ASC, ALLE.Naam ASC
     LIMIT p_Offset, p_Limit;
 END ;;
+DELIMITER ;
+/*!50003 SET sql_mode              = @saved_sql_mode */ ;
+/*!50003 SET character_set_client  = @saved_cs_client */ ;
+/*!50003 SET character_set_results = @saved_cs_results */ ;
+/*!50003 SET collation_connection  = @saved_col_connection */ ;
+/*!50003 DROP PROCEDURE IF EXISTS `sp_VoegProductLeveringToe` */;
+/*!50003 SET @saved_cs_client      = @@character_set_client */ ;
+/*!50003 SET @saved_cs_results     = @@character_set_results */ ;
+/*!50003 SET @saved_col_connection = @@collation_connection */ ;
+/*!50003 SET character_set_client  = utf8mb4 */ ;
+/*!50003 SET character_set_results = utf8mb4 */ ;
+/*!50003 SET collation_connection  = utf8mb4_unicode_ci */ ;
+/*!50003 SET @saved_sql_mode       = @@sql_mode */ ;
+/*!50003 SET sql_mode              = 'ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION' */ ;
+DELIMITER ;;
+CREATE DEFINER=`root`@`localhost` PROCEDURE `sp_VoegProductLeveringToe`(
+                IN p_LeverancierId TINYINT UNSIGNED,
+                IN p_ProductId TINYINT UNSIGNED,
+                IN p_Aantal SMALLINT UNSIGNED,
+                IN p_DatumEerstVolgendeLevering DATE,
+                OUT p_ResultCode TINYINT,
+                OUT p_ResultMessage VARCHAR(255)
+            )
+BEGIN
+                DECLARE v_IsActief BIT;
+                DECLARE v_HeeftLeverancier INT;
+
+                -- Foutafhandeling: rollback bij een fout
+                DECLARE EXIT HANDLER FOR SQLEXCEPTION
+                BEGIN
+                    ROLLBACK;
+                    SET p_ResultCode = -1;
+                    SET p_ResultMessage = 'Er is een databasefout opgetreden';
+                END;
+
+                -- Stap 1: Valideer aantal
+                IF p_Aantal IS NULL OR p_Aantal <= 0 THEN
+                    SET p_ResultCode = 4;
+                    SET p_ResultMessage = 'Aantal moet groter zijn dan 0';
+                ELSE
+                    -- Stap 2: Controleer of het product bestaat en actief is
+                    SELECT IsActief INTO v_IsActief
+                    FROM Product
+                    WHERE Id = p_ProductId
+                    LIMIT 1;
+
+                    IF v_IsActief IS NULL THEN
+                        SET p_ResultCode = 2;
+                        SET p_ResultMessage = 'Product niet gevonden';
+                    ELSEIF v_IsActief = 0 THEN
+                        -- Product is inactief: levering mag NIET worden opgeslagen
+                        SET p_ResultCode = 1;
+                        SET p_ResultMessage = 'Product is inactief';
+                    ELSE
+                        -- Stap 3: Controleer of de leverancier dit product levert
+                        SELECT COUNT(*) INTO v_HeeftLeverancier
+                        FROM ProductPerLeverancier
+                        WHERE LeverancierId = p_LeverancierId AND ProductId = p_ProductId;
+
+                        IF v_HeeftLeverancier = 0 THEN
+                            SET p_ResultCode = 3;
+                            SET p_ResultMessage = 'Leverancier levert dit product niet';
+                        ELSE
+                            -- Stap 4: Alles klopt, voer de transactie uit
+                            START TRANSACTION;
+
+                            -- Voeg de nieuwe levering toe aan ProductPerLeverancier
+                            INSERT INTO ProductPerLeverancier
+                                (LeverancierId, ProductId, DatumLevering, Aantal, DatumEerstVolgendeLevering, IsActief, Opmerking, DatumAangemaakt, DatumGewijzigd)
+                            VALUES
+                                (p_LeverancierId, p_ProductId, CURDATE(), p_Aantal, p_DatumEerstVolgendeLevering, 1, NULL, SYSDATE(6), SYSDATE(6));
+
+                            -- Verhoog de voorraad in het Magazijn
+                            UPDATE Magazijn
+                            SET AantalAanwezig = COALESCE(AantalAanwezig, 0) + p_Aantal,
+                                DatumGewijzigd = SYSDATE(6)
+                            WHERE ProductId = p_ProductId;
+
+                            COMMIT;
+
+                            SET p_ResultCode = 0;
+                            SET p_ResultMessage = 'Levering succesvol toegevoegd';
+                        END IF;
+                    END IF;
+                END IF;
+            END ;;
 DELIMITER ;
 /*!50003 SET sql_mode              = @saved_sql_mode */ ;
 /*!50003 SET character_set_client  = @saved_cs_client */ ;
@@ -785,4 +977,4 @@ DELIMITER ;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-13 22:16:39
+-- Dump completed on 2026-12-13 22:28:43
