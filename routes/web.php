@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AllergeenController;
 use App\Http\Controllers\GebruikerController;
 use App\Http\Controllers\MagazijnController;
 use App\Http\Controllers\ProfileController;
@@ -24,6 +25,12 @@ Route::middleware(['auth', 'rol:admin,magazijnmedewerker'])->group(function () {
     Route::get('/magazijn', [MagazijnController::class, 'index'])->name('magazijn.index');
     Route::get('/magazijn/{productId}/levering', [MagazijnController::class, 'levering'])->whereNumber('productId')->name('magazijn.levering');
     Route::get('/magazijn/{productId}/allergenen', [MagazijnController::class, 'allergenen'])->whereNumber('productId')->name('magazijn.allergenen');
+});
+
+// Userstory 01: Overzicht Allergenen - alleen voor manager en admin
+Route::middleware(['auth', 'rol:admin,manager'])->group(function () {
+    Route::get('/allergenen', [AllergeenController::class, 'index'])->name('allergenen.index');
+    Route::get('/allergenen/{productId}/leverancier', [AllergeenController::class, 'leverancier'])->whereNumber('productId')->name('allergenen.leverancier');
 });
 
 // Alleen admin mag het gebruikersoverzicht zien
