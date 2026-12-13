@@ -20,6 +20,11 @@
                             Overzicht Magazijn Jamin
                         </x-nav-link>
                     @endif
+                    @if (Auth::user()->magAllergenenZien())
+                        <x-nav-link :href="route('allergenen.index')" :active="request()->routeIs('allergenen.*')">
+                            Overzicht Allergenen
+                        </x-nav-link>
+                    @endif
                     @if (Auth::user()->heeftRol('admin'))
                         <x-nav-link :href="route('gebruikers.index')" :active="request()->routeIs('gebruikers.*')">
                             Gebruikers

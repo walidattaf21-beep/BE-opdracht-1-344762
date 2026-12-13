@@ -20,6 +20,15 @@
                 </tr>
             </thead>
             <tbody>
+                @if (Auth::user()->magAllergenenZien())
+                    <tr>
+                        <td>
+                            <a href="{{ route('allergenen.index') }}" class="jamin-link">Overzicht Allergenen</a>
+                            - producten met allergenen en de leverancier bekijken
+                        </td>
+                    </tr>
+                @endif
+
                 @if (Auth::user()->magMagazijnZien())
                     <tr>
                         <td>

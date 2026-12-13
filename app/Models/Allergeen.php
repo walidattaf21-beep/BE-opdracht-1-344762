@@ -22,4 +22,43 @@ class Allergeen
 
         return DB::select($sql, ['productId' => $productId]);
     }
+
+    /**
+     * Alle allergenen voor de keuzelijst (stored procedure sp_GetAllAllergenen).
+     */
+    public function getAllAllergenen(): array
+    {
+        return DB::select('CALL sp_GetAllAllergenen()');
+    }
+
+    /**
+     * Producten met allergenen, A-Z op naam product, per pagina
+     * (stored procedure sp_GetProductenMetAllergenen).
+     * Geef null mee als allergeenId om alle allergenen te tonen.
+     */
+    public function getProductenMetAllergenen(?int $allergeenId, int $offset, int $limit): array
+    {
+        return DB::select(
+            'CALL sp_GetProductenMetAllergenen(:allergeenId, :offset, :limit)',
+            [
+                'allergeenId' => $allergeenId,
+                'offset'      => $offset,
+                'limit'       => $limit,
+            ]
+        );
+    }
+
+    /**
+     * Totaal aantal records voor de pagination
+     * (stored procedure sp_CountProductenMetAllergenen).
+     */
+    public function countProductenMetAllergenen(?int $allergeenId): int
+    {
+        $result = DB::select(
+            'CALL sp_CountProductenMetAllergenen(:allergeenId)',
+            ['allergeenId' => $allergeenId]
+        );
+
+        return (int) ($result[0]->Aantal ?? 0);
+    }
 }

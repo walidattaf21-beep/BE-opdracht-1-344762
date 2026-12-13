@@ -19,6 +19,7 @@ class DatabaseSeeder extends Seeder
         $accounts = [
             ['name' => 'Admin Jamin',        'email' => 'admin@jamin.nl',      'rol' => 'admin'],
             ['name' => 'Magazijnmedewerker', 'email' => 'magazijn@jamin.nl',   'rol' => 'magazijnmedewerker'],
+            ['name' => 'Manager Jamin',      'email' => 'manager@jamin.nl',    'rol' => 'manager'],
             ['name' => 'Gebruiker Jamin',    'email' => 'gebruiker@jamin.nl',  'rol' => 'gebruiker'],
         ];
 
