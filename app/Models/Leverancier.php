@@ -46,4 +46,18 @@ class Leverancier
 
         return DB::select($sql, ['productId' => $productId]);
     }
+
+    /**
+     * Leveranciergegevens inclusief adres (uit tabel Contact) van een product
+     * (stored procedure sp_GetLeverancierByProductId).
+     */
+    public function getLeverancierMetContactByProductId(int $productId): ?object
+    {
+        $result = DB::select(
+            'CALL sp_GetLeverancierByProductId(:productId)',
+            ['productId' => $productId]
+        );
+
+        return $result[0] ?? null;
+    }
 }
