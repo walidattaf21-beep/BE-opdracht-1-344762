@@ -25,3 +25,12 @@
 .jamin-paginatie .actief { background: #2563eb; color: #fff; border-color: #2563eb; }
 .jamin-paginatie .uit { color: #9ca3af; }
 .jamin-aantal { margin-top: 8px; color: #6b7280; font-size: 14px; }
+
+/* Dashboard: knoppen naar de schermen */
+.jamin-knoppen { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; padding-top: 16px; border-top: 1px solid #f3f4f6; }
+.jamin-knop-link { display: inline-block; padding: 12px 22px; border-radius: 6px; color: #fff !important; font-weight: 600; font-size: 14px; text-decoration: none; font-family: Arial, Helvetica, sans-serif; }
+.jamin-knop-link:hover { opacity: .9; }
+.jamin-rood { background: #dc2626; }
+.jamin-blauw { background: #4f46e5; }
+.jamin-groen { background: #16a34a; }
+.jamin-grijs { background: #4b5563; }

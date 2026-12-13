@@ -4,6 +4,7 @@
 -- Version   Date         Author    Description
 -- *******   **********   ******    ******************
 -- 01        13-12-2026   Walid     New
+-- 02        13-12-2026   Walid     Geen filter op Product.IsActief (Winegums is inactief sinds opdracht 2)
 -- ******************************************************************************
 -- Voer eerst database/createscript.sql uit, daarna dit script.
 -- In phpMyAdmin: zet het scheidingsteken (Delimiter) op $$ of voer het script
@@ -60,7 +61,6 @@ BEGIN
     LEFT JOIN Magazijn AS MAGA
             ON MAGA.ProductId = PROD.Id
     WHERE   PPAL.IsActief = 1
-      AND   PROD.IsActief = 1
       AND   (p_AllergeenId IS NULL OR p_AllergeenId = 0 OR PPAL.AllergeenId = p_AllergeenId)
     ORDER BY PROD.Naam ASC, ALLE.Naam ASC
     LIMIT p_Offset, p_Limit;
@@ -80,7 +80,6 @@ BEGIN
     INNER JOIN Product AS PROD
             ON PROD.Id = PPAL.ProductId
     WHERE   PPAL.IsActief = 1
-      AND   PROD.IsActief = 1
       AND   (p_AllergeenId IS NULL OR p_AllergeenId = 0 OR PPAL.AllergeenId = p_AllergeenId);
 END$$
 

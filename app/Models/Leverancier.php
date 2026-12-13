@@ -2,10 +2,62 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;
 
-class Leverancier
+class Leverancier extends Model
 {
+    /**
+     * De tabel die bij dit model hoort.
+     */
+    protected $table = 'Leverancier';
+
+    /**
+     * De primary key van de tabel.
+     */
+    protected $primaryKey = 'Id';
+
+    /**
+     * Timestamps worden niet automatisch beheerd door Laravel.
+     */
+    public $timestamps = false;
+
+    /**
+     * De velden die mass-assignable zijn.
+     */
+    protected $fillable = [
+        'Naam',
+        'ContactPersoon',
+        'LeverancierNummer',
+        'Mobiel',
+        'IsActief',
+        'Opmerking',
+        'DatumAangemaakt',
+        'DatumGewijzigd',
+    ];
+
+    /**
+     * Relatie: Een leverancier heeft meerdere product-koppelingen.
+     */
+    public function productPerLeveranciers()
+    {
+        return $this->hasMany(ProductPerLeverancier::class, 'LeverancierId', 'Id');
+    }
+
+    /**
+     * Leveranciergegevens inclusief adres (uit tabel Contact) van een product
+     * (stored procedure sp_GetLeverancierByProductId).
+     */
+    public function getLeverancierMetContactByProductId(int $productId): ?object
+    {
+        $result = DB::select(
+            'CALL sp_GetLeverancierByProductId(:productId)',
+            ['productId' => $productId]
+        );
+
+        return $result[0] ?? null;
+    }
+
     /**
      * Haalt de leverancier op die het gekozen product levert.
      */
@@ -45,19 +97,5 @@ class Leverancier
                 ORDER BY PPLE.DatumLevering ASC';
 
         return DB::select($sql, ['productId' => $productId]);
-    }
-
-    /**
-     * Leveranciergegevens inclusief adres (uit tabel Contact) van een product
-     * (stored procedure sp_GetLeverancierByProductId).
-     */
-    public function getLeverancierMetContactByProductId(int $productId): ?object
-    {
-        $result = DB::select(
-            'CALL sp_GetLeverancierByProductId(:productId)',
-            ['productId' => $productId]
-        );
-
-        return $result[0] ?? null;
     }
 }

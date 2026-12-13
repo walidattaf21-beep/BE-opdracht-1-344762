@@ -2,10 +2,47 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;
 
-class Magazijn
+class Magazijn extends Model
 {
+    /**
+     * De tabel die bij dit model hoort.
+     */
+    protected $table = 'Magazijn';
+
+    /**
+     * De primary key van de tabel.
+     */
+    protected $primaryKey = 'Id';
+
+    /**
+     * Timestamps worden niet automatisch beheerd door Laravel.
+     */
+    public $timestamps = false;
+
+    /**
+     * De velden die mass-assignable zijn.
+     */
+    protected $fillable = [
+        'ProductId',
+        'VerpakkingsEenheidInKilogram',
+        'AantalAanwezig',
+        'IsActief',
+        'Opmerking',
+        'DatumAangemaakt',
+        'DatumGewijzigd',
+    ];
+
+    /**
+     * Relatie: Een magazijn-record hoort bij Ã©Ã©n product.
+     */
+    public function product()
+    {
+        return $this->belongsTo(Product::class, 'ProductId', 'Id');
+    }
+
     /**
      * Haalt alle producten op die in het magazijn staan,
      * gesorteerd op barcode oplopend.
